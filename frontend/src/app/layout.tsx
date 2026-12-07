@@ -9,6 +9,9 @@ const inter = Inter({ subsets: ['latin'] });
 export const metadata: Metadata = {
   title: 'AKAMA GROUPE | Solutions et Services Informatiques à Abidjan',
   description: 'Votre partenaire technologique à Abidjan : développement web et mobile, réseaux, téléphonie et vidéosurveillance.',
+  icons: {
+    icon: '/images/logos/LOGO-AKAMA.jpg', 
+  },
 };
 
 export default function RootLayout({
